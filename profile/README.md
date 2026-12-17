@@ -2,6 +2,10 @@
 
 *Making your life more "Thz"*
 
+## About
+
+Thz Team is an organization focused on the development of free (Open Source) software.
+
 ## Projects
 
 ### W2C
